@@ -28,7 +28,7 @@ took less than 5 minutes, then voila!
 15. Go to control panel -> admin and add us all as users – I used our email addresses, okay? 
 16. Open jupyter terminal, insert conda-forge channel, install packages, and clone github repo
 
-    $ sudo -E conda config --add channels conda-forge
+        $ sudo -E conda config --add channels conda-forge
 
 I guess the `sudo -E` _is_ really important!
 
